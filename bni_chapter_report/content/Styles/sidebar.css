@@ -1,0 +1,221 @@
+/* Sidebar Styles */
+.sidebar {
+    width: 300px;
+    background: white;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+    padding: 20px 0;
+    overflow: visible;
+    position: relative;
+    z-index: 100;
+    animation: slideInLeft 0.6s ease-out;
+}
+
+.sidebar-title {
+    padding: 0 20px 15px;
+    border-bottom: 2px solid var(--primary-green);
+    margin-bottom: 10px;
+    animation: slideInLeft 0.4s ease-out;
+}
+
+.sidebar-title h5 {
+    color: var(--primary-green);
+    font-weight: 700;
+    margin: 0;
+}
+
+.report-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    border: none;
+    background: white;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 0.95rem;
+    position: relative;
+    overflow: visible;
+    animation: slideInLeft 0.5s ease-out backwards;
+}
+
+.report-btn:nth-child(1) { animation-delay: 0.1s; }
+.report-btn:nth-child(2) { animation-delay: 0.2s; }
+.report-btn:nth-child(3) { animation-delay: 0.3s; }
+.report-btn:nth-child(4) { animation-delay: 0.4s; }
+.report-btn:nth-child(5) { animation-delay: 0.5s; }
+.report-btn:nth-child(6) { animation-delay: 0.6s; }
+.report-btn:nth-child(7) { animation-delay: 0.7s; }
+.report-btn:nth-child(8) { animation-delay: 0.8s; }
+
+.report-btn:hover {
+    background: linear-gradient(90deg, #E8F5E9 0%, white 100%);
+    border-left-color: var(--primary-green);
+    transform: translateX(5px);
+}
+
+.report-btn.active {
+    background: linear-gradient(90deg, #E8F5E9 0%, #F1F8E9 100%);
+    border-left-color: var(--primary-green);
+    color: var(--primary-green-dark);
+    font-weight: 600;
+}
+
+.report-btn-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.report-btn i.report-icon {
+    width: 25px;
+    font-size: 1.2rem;
+    color: var(--primary-green);
+    transition: all 0.3s ease;
+}
+
+.report-btn.active i.report-icon {
+    color: var(--primary-green-dark);
+}
+
+.report-btn:hover .report-icon {
+    animation: iconSpin 0.6s ease;
+}
+
+/* Info Button */
+.info-btn {
+    width: 24px;
+    height: 24px;
+    background: var(--primary-green);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    cursor: help;
+    transition: all 0.3s ease;
+    position: relative;
+    flex-shrink: 0;
+    z-index: 10000;
+    animation: pulse-green 3s infinite;
+}
+
+.info-btn:hover {
+    background: var(--primary-green-dark);
+    transform: scale(1.15);
+}
+
+/* Tooltip */
+.tooltip-custom {
+    position: absolute;
+    left: calc(100% + 15px);
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: 2px solid var(--primary-green);
+    border-radius: 10px;
+    padding: 12px 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    min-width: 280px;
+    max-width: 320px;
+    pointer-events: none;
+}
+
+.info-btn:hover .tooltip-custom {
+    opacity: 1;
+    visibility: visible;
+    left: calc(100% + 20px);
+}
+
+.tooltip-custom::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-right: 10px solid var(--primary-green);
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+}
+
+.tooltip-title {
+    color: var(--primary-green-dark);
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+}
+
+.tooltip-files {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.tooltip-file-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: #555;
+    padding: 3px 0;
+    line-height: 1.4;
+    flex-wrap: wrap;
+}
+
+.tooltip-file-item i {
+    color: var(--primary-green);
+    font-size: 0.7rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.tooltip-file-item span {
+    flex: 1;
+    min-width: 0;
+}
+
+.tooltip-file-item .badge {
+    background: var(--primary-green-light);
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Responsive for Sidebar */
+@media (max-width: 1200px) {
+    .tooltip-custom {
+        position: fixed;
+        left: 50% !important;
+        top: 50%;
+        transform: translate(-50%, -50%) !important;
+    }
+    
+    .tooltip-custom::before {
+        display: none;
+    }
+    
+    .info-btn:hover .tooltip-custom {
+        left: 50% !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .sidebar {
+        width: 100%;
+    }
+}
+

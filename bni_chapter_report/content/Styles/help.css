@@ -1,0 +1,207 @@
+/* Help Section Styles */
+.help-section {
+    background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 0;
+    border-left: 5px solid var(--primary-green);
+    animation: slideInBottom 0.8s ease-out;
+    height: fit-content;
+}
+
+.help-section h5 {
+    color: var(--primary-green-dark);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.help-item {
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+    animation: slideInRight 0.5s ease-out backwards;
+}
+
+.help-item:nth-child(1) { animation-delay: 0.1s; }
+.help-item:nth-child(2) { animation-delay: 0.2s; }
+.help-item:nth-child(3) { animation-delay: 0.3s; }
+.help-item:nth-child(4) { animation-delay: 0.4s; }
+
+.help-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.help-text {
+    width: 100%;
+}
+
+.help-text h6 {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.help-text p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.help-image {
+    flex-shrink: 0;
+}
+
+.help-thumbnail {
+    width: 80px;
+    height: 60px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    object-fit: cover;
+    border: 2px solid #e0e0e0;
+}
+
+.help-thumbnail:hover {
+    transform: scale(1.05);
+    border-color: var(--primary-green);
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+/* YouTube Tutorial Styles */
+.youtube-tutorial {
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 15px;
+    color: white;
+}
+
+.youtube-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.youtube-icon {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.youtube-header h6 {
+    margin: 0;
+    font-weight: 700;
+    color: white;
+}
+
+.youtube-video-container {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.youtube-video-container iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 180%;
+    height: 180%;
+    transform: translate(-50%, -50%);
+    border: none;
+    border-radius: 12px;
+}
+
+.youtube-play-button {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff0000;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.youtube-info {
+    flex: 1;
+}
+
+.youtube-info h6 {
+    margin: 0 0 5px 0;
+    font-weight: 600;
+    color: white;
+}
+
+.youtube-info p {
+    margin: 0 0 10px 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.youtube-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.youtube-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.youtube-link {
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.1);
+}
+
+.youtube-link:hover {
+    color: white;
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+/* Responsive for Help */
+@media (max-width: 768px) {
+    .help-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .help-image {
+        order: -1;
+    }
+    
+    .help-thumbnail {
+        width: 100%;
+        max-width: 200px;
+        height: 120px;
+    }
+    
+    .youtube-video-container {
+        height: 200px;
+    }
+    
+    .youtube-meta {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}

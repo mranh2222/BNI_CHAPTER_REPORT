@@ -1,0 +1,219 @@
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .tooltip-custom {
+        position: fixed;
+        left: 50% !important;
+        top: 50%;
+        transform: translate(-50%, -50%) !important;
+    }
+    
+    .tooltip-custom::before {
+        display: none;
+    }
+    
+    .info-btn:hover .tooltip-custom {
+        left: 50% !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .main-container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+    }
+    
+    .header h1 {
+        font-size: 1.4rem;
+    }
+    
+    .header p {
+        font-size: 0.85rem;
+    }
+    
+    .header-logo {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .meeting-date-inputs {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .date-input-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .date-input-group select,
+    .date-input-group input {
+        width: 100%;
+    }
+    
+    .report-header-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .report-buttons {
+        justify-content: center;
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 15px;
+    }
+    
+    .content-card {
+        padding: 20px;
+    }
+    
+    .section-title {
+        font-size: 1rem;
+    }
+    
+    .btn-green,
+    .btn-outline-green {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .report-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .report-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .help-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .help-image {
+        order: -1;
+    }
+    
+    .help-thumbnail {
+        width: 100%;
+        max-width: 200px;
+        height: 120px;
+    }
+    
+    .youtube-video-container {
+        height: 200px;
+    }
+    
+    .youtube-meta {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    /* Responsive for Upload and Help Row */
+    .row {
+        margin: 0;
+    }
+    
+    .col-md-6 {
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, var(--primary-green-dark), var(--primary-green));
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-left h5 {
+    margin: 0 0 10px 0;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.footer-left p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.footer-author {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.footer-author i {
+    color: #FFD700;
+    margin-right: 8px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    opacity: 0.9;
+}
+
+.footer-link:hover {
+    color: #FFD700;
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+.footer-divider {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin: 20px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-right {
+        text-align: center;
+    }
+    
+    .footer-links {
+        justify-content: center;
+    }
+}
